@@ -1,0 +1,11 @@
+<RCC>
+    <qresource prefix="/sounds">
+        <file>gameover.wav</file>
+        <file>hit.mp3</file>
+        <file>jump.mp3</file>
+        <file>mario.mp3</file>
+        <file>coin.mp3</file>
+        <file>Cong.mp3</file>
+        <file>video.mp4</file>
+    </qresource>
+</RCC>

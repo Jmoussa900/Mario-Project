@@ -1,0 +1,20 @@
+<RCC>
+    <qresource prefix="/images">
+        <file>background.png</file>
+        <file>background 2.png</file>
+        <file>zoombie.PNG</file>
+        <file>mario.PNG</file>
+        <file>cloud.PNG</file>
+        <file>background 3.JPG</file>
+        <file>coin.PNG</file>
+        <file>waterdrops.PNG</file>
+        <file>background 6.JPG</file>
+        <file>block.png</file>
+        <file>umbrella.PNG</file>
+        <file>shield front view.PNG</file>
+        <file>brick.jpg</file>
+        <file>wall.png</file>
+        <file>background 7.jpg</file>
+        <file>sheildsideview.png</file>
+    </qresource>
+</RCC>

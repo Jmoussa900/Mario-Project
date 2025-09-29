@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Rules</class>
+ <widget class="QDialog" name="Rules">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1027</width>
+    <height>704</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Dialog</string>
+  </property>
+  <widget class="QLabel" name="label">
+   <property name="geometry">
+    <rect>
+     <x>30</x>
+     <y>70</y>
+     <width>1011</width>
+     <height>511</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Game rules 
+ -You have a health bar of size three and maxLife of count five everytime you collide with an obstacle the health decreases and when you reach zero, 
+ the level automatically restarts and maxLife decreases and when reached zero game is over. 
+ -You will encounter moving and static obstacles. 
+  -Moving obstacles like rectangles, rain, and bullets 
+ -Static obstacles like blocks, bricks, and walls 
+ -Health is effected by all types of collisions except with static obstacles, score increases only when rectangle obstacles and bullets are avoided. 
+ You have coins that will show up randomly throughout the game this feature increases the power and when you have enough power a message will 
+ come up to ask you if you would like to buy a powerup feature to protect you from rain and bullets and the score increases.</string>
+   </property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
